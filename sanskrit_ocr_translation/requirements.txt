@@ -1,0 +1,15 @@
+streamlit
+opencv-python-headless
+numpy
+Pillow
+pytesseract
+scikit-learn
+black
+ruff
+pytest
+python-dotenv
+jiwer
+sacrebleu
+deep-translator
+torch
+torchvision
